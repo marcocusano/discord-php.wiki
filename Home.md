@@ -6,9 +6,10 @@ If you are looking for a first configuration, you must [click here](https://gith
 # Legal
 This library has been developed with the sole purpose of simplifying all website and web application developers who wish to connect to Discord and who use PHP as a programming language.
 **Everything to support the [Wumpus](https://discordapp.com)!**
+Please feel free to share this library with anyone, as long as you follow the guidelines of the **GPL 3.0**. 
 
 # References
-You will never need to specify endpoints, you will only need to call the necessary functions to get all the information you need, sometimes passing parameters, others cuddling a Wumpus puppy ... Be careful! Don't touch his tail, he might run away!
+You will never need to specify endpoints, just call functions to get all the information you need, sometimes passing parameters, others cuddling a Wumpus puppy ... Be careful! Don't touch his tail, he might run away!
 
 # Resources
 Let's start coding, I know, You are more excited than me!
