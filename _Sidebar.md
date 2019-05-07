@@ -29,8 +29,8 @@
             <li><a href="/marcocusano/discord-php/wiki/invites">Invites</a>
                 <ul>
                     <li><a href="/marcocusano/discord-php/wiki/invites#create-">create</a></li>
-                    <li><a href="/marcocusano/discord-php/wiki/invites#get-">create</a></li>
-                    <li><a href="/marcocusano/discord-php/wiki/invites#delete-">create</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/invites#get-">get</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/invites#delete-">delete</a></li>
                 </ul>
             </li>
             <li><a href="/marcocusano/discord-php/wiki/medias">Medias</a></li>
