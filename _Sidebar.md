@@ -22,6 +22,7 @@
                     <li><a href="/marcocusano/discord-php/wiki/channels#messages-">messages</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#pin-">pin</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#pins-">pins</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#react-">react</a></li>
                 </ul>
             </li>
             <li><a href="#guilds">Guilds</a></li>
