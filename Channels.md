@@ -172,6 +172,7 @@ Pin a message in a channel. Requires the `MANAGE_MESSAGES` permission. Returns a
 
 ```PHP
 $discord->channels->pin("CHANNEL_ID", "MESSAGE_ID");
+```
 
 ***
 
