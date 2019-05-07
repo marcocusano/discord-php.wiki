@@ -34,7 +34,13 @@
                 </ul>
             </li>
             <li><a href="/marcocusano/discord-php/wiki/medias">Medias</a></li>
-            <li><a href="/marcocusano/discord-php/wiki/oauth2">oAuth2</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/oauth2">oAuth2</a>
+                <ul>
+                    <li><a href="/marcocusano/discord-php/wiki/oauth2#authorize-">authorize</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/oauth2#gettoken-">getToken</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/oauth2#revoke-">revoke</a></li>
+                </ul>
+            </li>
             <li><a href="/marcocusano/discord-php/wiki/users">Users</a>
                 <ul>
                     <li><a href="/marcocusano/discord-php/wiki/users#dms-">DMs</a></li>
@@ -42,7 +48,6 @@
                     <li><a href="/marcocusano/discord-php/wiki/users#get-">get</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/users#guilds-">guilds</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/users#leaveguild-">leaveGuild</a></li>
-                    <li><a href="/marcocusano/discord-php/wiki/users#me-">Me</a></li>
                 </ul>
             </li>
             <li><a href="/marcocusano/discord-php/wiki/webhooks">WebHooks</a></li>
