@@ -16,15 +16,20 @@ Let's start coding, I know, You are more excited than me!
 ### [Channels](/marcocusano/discord-php/wiki/Channels)
 How to use **`$discord->channels`** functions.
 
-### Guilds
+### [Guilds](/marcocusano/discord-php/wiki/Guilds)
+How to use **`$discord->guilds`** functions.
 
-### Invites
+### [Invites](/marcocusano/discord-php/wiki/Invites)
+How to use **`$discord->invites`** functions.
 
-### Medias
+### [Medias](/marcocusano/discord-php/wiki/Medias)
+How to use **`$discord->medias`** functions.
 
-### oAuth2
+### [oAuth2](/marcocusano/discord-php/wiki/oAuth2)
+How to use **`$discord->oauth2`** functions.
 
-### Users
+### [Users](/marcocusano/discord-php/wiki/Users)
+How to use **`$discord->users`** functions.
 
-### WebHooks
+### WebHooks/marcocusano/discord-php/wiki/WebHooks
 Currently under development
