@@ -56,5 +56,5 @@ Revoke a Token
 
 ```PHP
 $params = array( "redirect_uri" => "https://yourdomain.com/redirect", );
-$link = $discord->oauth2->revoke($params);
+$discord->oauth2->revoke($params);
 ```
