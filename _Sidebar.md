@@ -10,7 +10,7 @@
                     <li><a href="/marcocusano/discord-php/wiki/channels#create-">create</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#createinvite-">createInvite</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#createmessage-">createMessage</a></li>
-                    <li><a href="/marcocusano/discord-php/wiki/channels#delete-">Delete</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#delete-">delete</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#deletemessage-">deleteMessage</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#deletepin-">deletePin</a></li>
                     <li><a href="/marcocusano/discord-php/wiki/channels#deletereactions-">deleteReactions</a></li>
