@@ -13,42 +13,8 @@ You will never need to specify endpoints, you will only need to call the necessa
 # Resources
 Let's start coding, I know, You are more excited than me!
 
-### Channels
-#### Use `$discord->channels`
-<div align="center">
-   <table align="center">
-      <thead>
-         <th>Function</th>
-         <th>Description</th>
-         <th>Parameters</th>
-      </thead>
-      <tbody>
-         <!-- bulkDelete -->
-         <tr>
-            <td>bulkDelete</td>
-            <td>Delete multiple messages in a single request. This endpoint can only be used on guild channels and requires the <code>MANAGE_MESSAGES</code> permission. Returns a 204 empty response on success. Fires multiple Message Delete Gateway events.</td>
-            <td><code>$channelID</code> (Number)</td>
-         </tr>
-         <tr>
-            <td><b>Usage:</b></td>
-            <td colspan="2"><code>$discord->channels-><strong>bulkDelete("322068213993308170")</strong>;</code></td>
-         </tr>
-        <!-- create -->
-        <tr>
-           <td>create</td>
-           <td>Create a new channel object for the guild. Requires the <code>MANAGE_CHANNELS</code> permission. Returns the new channel object on success.</td>
-           <td>
-               <code>$guildID</code> (Number)<br><br>
-               <code><a href="https://discordapp.com/developers/docs/resources/guild#create-guild-channel" target="_blank">$params</a></code> (Array)
-           </td>
-        </tr>
-        <tr>
-           <td><b>Usage:</b></td>
-           <td colspan="2"><code>$discord->channels-><strong>create("322068213993308170", array("name" => "channel-name"))</strong>;</code></td>
-        </tr>
-      </tbody>
-   </table>
-</div>
+### [Channels](/marcocusano/discord-php/wiki/Channels)
+How to use **`$discord->channels`** functions.
 
 ### Guilds
 
