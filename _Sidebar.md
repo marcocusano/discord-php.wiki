@@ -25,12 +25,18 @@
                     <li><a href="/marcocusano/discord-php/wiki/channels#react-">react</a></li>
                 </ul>
             </li>
-            <li><a href="#guilds">Guilds</a></li>
-            <li><a href="#invites">Invites</a></li>
-            <li><a href="#medias">Medias</a></li>
-            <li><a href="#oauth2">oAuth2</a></li>
-            <li><a href="#users">Users</a></li>
-            <li><a href="#webhooks">WebHooks</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/guilds">Guilds</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/invites">Invites</a>
+                <ul>
+                    <li><a href="/marcocusano/discord-php/wiki/invites#create-">create</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/invites#get-">create</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/invites#delete-">create</a></li>
+                </ul>
+            </li>
+            <li><a href="/marcocusano/discord-php/wiki/medias">Medias</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/oauth2">oAuth2</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/users">Users</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/webhooks">WebHooks</a></li>
         </ul>
     </li>
     
