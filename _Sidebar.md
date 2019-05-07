@@ -33,7 +33,18 @@
                     <li><a href="/marcocusano/discord-php/wiki/invites#delete-">delete</a></li>
                 </ul>
             </li>
-            <li><a href="/marcocusano/discord-php/wiki/medias">Medias</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/medias">Medias</a>
+                <ul>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#applicationicon-">applicationIcon</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#assets-">assets</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#emoji-">emoji</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#guildbanner-">guildBanner</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#guildicon-">guildIcon</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#guildsplash-">guildSplash</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#useravatar-">userAvatar</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/medias#randomavatar-">randomAvatar</a></li>
+                </ul>
+            </li>
             <li><a href="/marcocusano/discord-php/wiki/oauth2">oAuth2</a>
                 <ul>
                     <li><a href="/marcocusano/discord-php/wiki/oauth2#authorize-">authorize</a></li>
