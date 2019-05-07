@@ -31,5 +31,5 @@ How to use **`$discord->oauth2`** functions.
 ### [Users](/marcocusano/discord-php/wiki/Users)
 How to use **`$discord->users`** functions.
 
-### WebHooks/marcocusano/discord-php/wiki/WebHooks
+### WebHooks
 Currently under development
