@@ -1,10 +1,29 @@
 <ol>
-    <li><a href="#introduction">Introduction</a></li>
-    <li><a href="#legal">Legal</a></li>
-    <li><a href="#references">References</a></li>
-    <li><a href="#resources">Resources</a>
+    <li><a href="/marcocusano/discord-php/wiki/#introduction">Introduction</a></li>
+    <li><a href="/marcocusano/discord-php/wiki/#legal">Legal</a></li>
+    <li><a href="/marcocusano/discord-php/wiki/#references">References</a></li>
+    <li><a href="/marcocusano/discord-php/wiki/#resources">Resources</a>
         <ul>
-            <li><a href="#channels">Channels</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/channels">Channels</a>
+                <ul>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#bulkdelete-">bulkDelete</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#create-">create</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#createinvite-">createInvite</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#createmessage-">createMessage</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#delete-">Delete</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#deletemessage-">deleteMessage</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#deletepin-">deletePin</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#deletereactions-">deleteReactions</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#edit-">edit</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#editmessage-">editMessage</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#get-">get</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#message-">message</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#messagereactions-">messageReactions</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#messages-">messages</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#pin-">pin</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/channels#pins-">pins</a></li>
+                </ul>
+            </li>
             <li><a href="#guilds">Guilds</a></li>
             <li><a href="#invites">Invites</a></li>
             <li><a href="#medias">Medias</a></li>
