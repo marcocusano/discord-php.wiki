@@ -103,5 +103,5 @@
             <li>WebHooks</li>
         </ul>
     </li>
-    
+    <li><a href="/marcocusano/discord-php/wiki/examples">Examples</a>
 </ol>
