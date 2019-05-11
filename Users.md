@@ -45,7 +45,7 @@ Returns a list of partial guild objects the current user is a member of. Require
 // Example 1 (Get my Guilds)
 $discord->users->guilds();
 // Example 2 (Get User Guilds)
-$discord->users->get("USER_ID", "AUTH_TOKEN);
+$discord->users->guilds("USER_ID");
 ```
 
 ***
