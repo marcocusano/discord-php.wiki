@@ -286,7 +286,7 @@ $discord->guilds->addMemberRole("GUILD_ID", "USER_ID", "ROLE_ID");
 Returns a list of guild member objects that are members of the guild.
 
 ```PHP
-$discord->guilds->member("GUILD_ID");
+$discord->guilds->members("GUILD_ID");
 ```
 
 ***
