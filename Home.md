@@ -46,6 +46,7 @@ This is one of the first, simpler but at the same time one of the most powerful 
 
 Before coding your bot you must follow these steps to configure it, running the `discord-php` as bot and not only for cURL requests:
 - Get and first configure this lib as described here
+- Extract `/vendor.zip` in the same folder
 - Go to the `/config.json` file and set `run_bot : true`
 
 ### [Events](/marcocusano/discord-php/wiki/Events)
