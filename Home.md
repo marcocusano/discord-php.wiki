@@ -45,7 +45,7 @@ Currently under development
 This is one of the first, simpler but at the same time one of the most powerful Discord libraries ever created for PHP developers, as long as you are able to use it on **WebServer** and/or as **PHP CLI** script.
 
 Before coding your bot you must follow these steps to configure it, running the `discord-php` as bot and not only for cURL requests:
-- Get and first configure this lib as described here
+- Get and first configure this lib as described [here](/marcocusano/discord-php)
 - Extract `/vendor.zip` in the same folder
 - Go to the `/config.json` file and set `run_bot : true`
 
