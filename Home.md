@@ -48,8 +48,11 @@ Before coding your bot you must follow these steps to configure it, running the 
 - Get and first configure this lib as described here
 - Go to the `/config.json` file and set `run_bot : true`
 
-### Events
-Now you must understand how to manage the bot events and write your own code, everything described to the events area.
+### [Events](/marcocusano/discord-php/wiki/Events)
+Now you must understand how to manage the bot events, everything described [here](/marcocusano/discord-php/wiki/Events).
+
+### [Write your code](/marcocusano/discord-php/wiki/Event-Coding)
+How to create your own code and manage each event.
 
 ### Ready to play
 You are now ready to test your bot then:
