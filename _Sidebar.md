@@ -25,6 +25,12 @@
                     <li><a href="/marcocusano/discord-php/wiki/channels#react-">react</a></li>
                 </ul>
             </li>
+            <li><a href="/marcocusano/discord-php/wiki/gateway">Gateway</a>
+                <ul>
+                    <li><a href="/marcocusano/discord-php/wiki/gateway#get-">get</a></li>
+                    <li><a href="/marcocusano/discord-php/wiki/gateway#getbot-">getBot</a></li>
+                </ul>
+            </li>
             <li><a href="/marcocusano/discord-php/wiki/guilds">Guilds</a>
                 <ul>
                     <li><a href="/marcocusano/discord-php/wiki/guilds#ban-">ban</a></li>
