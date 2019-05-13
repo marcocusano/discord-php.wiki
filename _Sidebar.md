@@ -112,7 +112,8 @@
     <li><a href="/marcocusano/discord-php/wiki#bot">Bot</a>
         <ul>
             <li><a href="/marcocusano/discord-php/wiki/events">Events</a></li>
-            <li><a href="/marcocusano/discord-php/wiki/event-coding">Write your code</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/event-coding">Event coding</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/event-coding#event-inner-payloads">Event payloads</a></li>
         </ul>
     </li>
     <li><a href="/marcocusano/discord-php/wiki/examples">Examples</a>
