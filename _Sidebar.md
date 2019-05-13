@@ -104,10 +104,14 @@
         </ul>
     </li>
     <li><a href="/marcocusano/discord-php/wiki#bot">Bot</a>
-        <li><a href="/marcocusano/discord-php/wiki/events">Events</a></li>
-        <li><a href="/marcocusano/discord-php/wiki/event-coding">Write your code</a></li>
+        <ul>
+            <li><a href="/marcocusano/discord-php/wiki/events">Events</a></li>
+            <li><a href="/marcocusano/discord-php/wiki/event-coding">Write your code</a></li>
+        </ul>
     </li>
     <li><a href="/marcocusano/discord-php/wiki/examples">Examples</a>
-        <li><a href="/marcocusano/discord-php/wiki/examples#login-with-discord">Login with Discord</a></li>
+        <ul>
+            <li><a href="/marcocusano/discord-php/wiki/examples#login-with-discord">Login with Discord</a></li>
+        </ul>
     </li>
 </ol>
