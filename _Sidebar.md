@@ -118,6 +118,7 @@
     </li>
     <li><a href="/marcocusano/discord-php/wiki/examples">Examples</a>
         <ul>
+            <li><a href="/marcocusano/discord-php/wiki/examples#get-user-avatar">Get User Avatar</a></li>
             <li><a href="/marcocusano/discord-php/wiki/examples#login-with-discord">Login with Discord</a></li>
         </ul>
     </li>
