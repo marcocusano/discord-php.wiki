@@ -5,7 +5,7 @@ You need `user.id` and `user.avatar` keys to request a User Avatar then first of
 $user = $discord->users->get("USER_ID");
 ```
 #### STEP #2 - Get Avatar frome Medias
-You will receive a direct link of the avatar inside the `$avatar` var. A [randomAvatar](/marcocusano/discord-php/wiki/medias#randomavatar) will be used on Avatar not found.
+You will receive a direct link of the Avatar inside `$avatar`. A [randomAvatar](/marcocusano/discord-php/wiki/medias#randomavatar) will be used on Avatar not found.
 ```PHP
 $avatar = $discord->medias->userAvatar($user->id, $user->avatar);
 ```
