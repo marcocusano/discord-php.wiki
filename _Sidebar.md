@@ -1,9 +1,9 @@
 <a href="/marcocusano/discord-php/wiki/#introduction">Introduction</a>
-***
+
 <a href="/marcocusano/discord-php/wiki/#legal">Legal</a>
-***
+
 <a href="/marcocusano/discord-php/wiki/#references">References</a>
-***
+
 <a href="/marcocusano/discord-php/wiki/channels"><img src="https://i.imgur.com/6rRbxYP.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/channels#bulkdelete-">bulkDelete</a></li>
