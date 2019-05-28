@@ -44,14 +44,14 @@
         <li><a href="/marcocusano/discord-php/wiki/guilds#delete-">delete</a></li>
         <li><a href="/marcocusano/discord-php/wiki/guilds#deletechannel-">deleteChannel</a></li>
         <li><a href="/marcocusano/discord-php/wiki/guilds#deleteemoji-">deleteEmoji</a></li>
-        <li>deleteIntegration</li> 
-        <li><a href="/marcocusano/discord-php/wiki/guilds#deleterole-">deleteRole</a></li> 
-        <li><a href="/marcocusano/discord-php/wiki/guilds#edit-">edit</a></li> 
+        <li>deleteIntegration</li>
+        <li><a href="/marcocusano/discord-php/wiki/guilds#deleterole-">deleteRole</a></li>
+        <li><a href="/marcocusano/discord-php/wiki/guilds#edit-">edit</a></li>
         <li><a href="/marcocusano/discord-php/wiki/guilds#editchannel-">editChannel</a></li>
-        <li>editEmbed</li>  
-        <li><a href="/marcocusano/discord-php/wiki/guilds#editemoji-">editEmoji</a></li>  
-        <li>editIntegration</li>      
-        <li><a href="/marcocusano/discord-php/wiki/guilds#editrole-">editRole</a></li> 
+        <li>editEmbed</li>
+        <li><a href="/marcocusano/discord-php/wiki/guilds#editemoji-">editEmoji</a></li>
+        <li>editIntegration</li>
+        <li><a href="/marcocusano/discord-php/wiki/guilds#editrole-">editRole</a></li>
         <li>embed</li>
         <li><a href="/marcocusano/discord-php/wiki/guilds#emoji-">emoji</a></li>
         <li><a href="/marcocusano/discord-php/wiki/guilds#emojis-">emojis</a></li>
@@ -106,7 +106,8 @@
         <li><a href="/marcocusano/discord-php/wiki/users#leaveguild-">leaveGuild</a></li>
     </ul>
 
-<a href="#">WebHooks</a>
+<a href="#"><img src="https://i.imgur.com/QSYGyAf.png" /></a>
+Under development
 
 <a href="/marcocusano/discord-php/wiki#bot"><img src="https://i.imgur.com/Wj16ifC.png" /></a>
     <ul>
