@@ -1,9 +1,9 @@
 <a href="/marcocusano/discord-php/wiki/#introduction">Introduction</a>
-
+***
 <a href="/marcocusano/discord-php/wiki/#legal">Legal</a>
-
+***
 <a href="/marcocusano/discord-php/wiki/#references">References</a>
-
+***
 <a href="/marcocusano/discord-php/wiki/channels"><img src="https://i.imgur.com/6rRbxYP.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/channels#bulkdelete-">bulkDelete</a></li>
@@ -24,13 +24,13 @@
         <li><a href="/marcocusano/discord-php/wiki/channels#pins-">pins</a></li>
         <li><a href="/marcocusano/discord-php/wiki/channels#react-">react</a></li>
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/gateway"><img src="https://i.imgur.com/QconQat.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/gateway#get-">get</a></li>
         <li><a href="/marcocusano/discord-php/wiki/gateway#getbot-">getBot</a></li>
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/guilds"><img src="https://i.imgur.com/uyKo0s6.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/guilds#ban-">ban</a></li>
@@ -70,14 +70,14 @@
         <li><a href="/marcocusano/discord-php/wiki/guilds#vanity-">vanity</a></li> 
         <li>widget</li>                
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/invites"><img src="https://i.imgur.com/pTHrbzQ.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/invites#create-">create</a></li>
         <li><a href="/marcocusano/discord-php/wiki/invites#get-">get</a></li>
         <li><a href="/marcocusano/discord-php/wiki/invites#delete-">delete</a></li>
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/medias"><img src="https://i.imgur.com/L2Y5zcJ.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/medias#applicationicon-">applicationIcon</a></li>
@@ -89,14 +89,14 @@
         <li><a href="/marcocusano/discord-php/wiki/medias#useravatar-">userAvatar</a></li>
         <li><a href="/marcocusano/discord-php/wiki/medias#randomavatar-">randomAvatar</a></li>
    </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/oauth2"><img src="https://i.imgur.com/GUjbuci.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/oauth2#authorize-">authorize</a></li>
         <li><a href="/marcocusano/discord-php/wiki/oauth2#gettoken-">getToken</a></li>
         <li><a href="/marcocusano/discord-php/wiki/oauth2#revoke-">revoke</a></li>
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/users"><img src="https://i.imgur.com/eEUZGg0.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/users#dms-">DMs</a></li>
@@ -105,17 +105,17 @@
         <li><a href="/marcocusano/discord-php/wiki/users#guilds-">guilds</a></li>
         <li><a href="/marcocusano/discord-php/wiki/users#leaveguild-">leaveGuild</a></li>
     </ul>
-
+***
 <a href="#"><img src="https://i.imgur.com/QSYGyAf.png" /></a>
 Under development
-
+***
 <a href="/marcocusano/discord-php/wiki#bot"><img src="https://i.imgur.com/Wj16ifC.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/events">Events</a></li>
         <li><a href="/marcocusano/discord-php/wiki/event-coding">Event coding</a></li>
         <li><a href="/marcocusano/discord-php/wiki/event-coding#event-inner-payloads">Event payloads</a></li>
     </ul>
-
+***
 <a href="/marcocusano/discord-php/wiki/examples"><img src="https://i.imgur.com/khAFsHb.png" /></a>
     <ul>
         <li><a href="/marcocusano/discord-php/wiki/examples#get-user-avatar">Get User Avatar</a></li>
