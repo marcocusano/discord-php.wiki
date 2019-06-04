@@ -120,9 +120,20 @@
 
 ***
 
-<a href="#"><img src="https://i.imgur.com/QSYGyAf.png" /></a>
-
-Under development
+<a href="/marcocusano/discord-php/wiki/webhooks"><img src="https://i.imgur.com/QSYGyAf.png" /></a>
+    <ul>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#channel-">channel</a></li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#create-">create</a></li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#delete-">delete</a></li>
+        <li>deleteByToken</li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#edit-">edit</a></li>
+        <li>editByToken</li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#execute-">execute</a></li>
+        <li>executeGitHub</li>
+        <li>executeSlack</li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#get-">get</a></li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#guild-">guild</a></li>
+    </ul>
 
 ***
 
