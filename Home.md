@@ -38,8 +38,8 @@ How to use **`$discord->oauth2`** functions.
 ### [Users](/marcocusano/discord-php/wiki/Users)
 How to use **`$discord->users`** functions.
 
-### WebHooks
-Currently under development
+### [WebHooks](/marcocusano/discord-php/wiki/WebHooks)
+How to use **`$discord->webhooks`** functions.
 
 # Bot
 This is one of the first, simpler but at the same time one of the most powerful Discord libraries ever created for PHP developers, as long as you are able to use it on **WebServer** and/or as **PHP CLI** script.
