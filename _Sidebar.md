@@ -128,7 +128,7 @@
         <li>deleteByToken</li>
         <li><a href="/marcocusano/discord-php/wiki/webhooks#edit-">edit</a></li>
         <li>editByToken</li>
-        <li><a href="/marcocusano/discord-php/wiki/webhooks#execute-">execute</a></li>
+        <li><a href="/marcocusano/discord-php/wiki/webhooks#execute-alpha-">execute</a> (alpha)</li>
         <li>executeGitHub</li>
         <li>executeSlack</li>
         <li><a href="/marcocusano/discord-php/wiki/webhooks#get-">get</a></li>
